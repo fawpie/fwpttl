@@ -1,0 +1,7 @@
+fwpttl
+fwpttl.exe
+dist/
+*.o
+*.obj
+*.pdb
+.DS_Store
